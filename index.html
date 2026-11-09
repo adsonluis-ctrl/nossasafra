@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nossa Safra 2026 · Memórias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#04163F;color:#fff;font-family:Inter,sans-serif;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:520px;margin:0 auto;padding:40px 24px 40px}
+.logo{display:block;width:124px;height:auto;margin:0 auto}
+.head{text-align:center;margin-top:40px}
+.eyebrow{margin:0;font-size:12px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#7FB0FF}
+h1{margin:14px 0 0;font-size:clamp(38px,11vw,50px);font-weight:300;line-height:1.1;letter-spacing:-.02em}
+h1 b{font-weight:700;color:#7FB0FF}
+.lead{margin:14px 0 0;font-size:17px;line-height:1.5;color:rgba(255,255,255,.8)}
+form{margin-top:32px;display:flex;flex-direction:column;gap:22px}
+label,.label{display:block;font-size:15px;font-weight:600;margin-bottom:8px}
+input[type=text]{width:100%;font:inherit;font-size:17px;color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:15px 16px}
+input[type=text]:focus{outline:2px solid #7FB0FF;outline-offset:1px;border-color:transparent}
+::placeholder{color:rgba(255,255,255,.5)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pick{display:flex;align-items:center;justify-content:center;min-height:96px;padding:18px;text-align:center;border:1px dashed rgba(127,176,255,.7);border-radius:16px;font-size:16px;font-weight:600;color:#7FB0FF;cursor:pointer;margin:0}
+.pick:hover{background:rgba(127,176,255,.08)}
+#files{position:absolute;opacity:0;width:1px;height:1px}
+#files:focus-visible + .pick{outline:2px solid #7FB0FF;outline-offset:2px}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.thumb{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:rgba(255,255,255,.08)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb button{position:absolute;top:0;right:0;width:44px;height:44px;border:0;background:transparent;cursor:pointer;padding:0}
+.thumb button span{position:absolute;top:5px;right:5px;width:24px;height:24px;line-height:24px;border-radius:50%;background:#04163F;color:#fff;font-size:15px;text-align:center}
+.thumb.done::after{content:"✓";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(4,22,63,.6);font-size:26px;font-weight:700}
+.btn{display:block;width:100%;padding:18px 24px;border:0;border-radius:999px;background:#1D4FE8;color:#fff;font:inherit;font-size:17px;font-weight:600;cursor:pointer}
+.btn:hover{background:#3466F0}
+.btn:disabled{opacity:.6;cursor:default}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.bar{height:6px;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:#7FB0FF;transition:width .25s}
+#status{min-height:22px;margin:12px 0 0;font-size:15px;line-height:1.4;text-align:center;color:rgba(255,255,255,.85)}
+[hidden]{display:none!important}
+#ok{text-align:center;margin-top:56px}
+#ok .btn{margin-top:32px}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="data:image/png;base64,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" alt="PARCER">
+
+  <section id="start">
+    <div class="head">
+      <p class="eyebrow">Nossa Safra 2026</p>
+      <h1>Compartilhe suas <b>memórias.</b></h1>
+      <p class="lead">Escolha suas fotos de 2026 e envie.</p>
+    </div>
+
+    <form id="form" novalidate>
+      <div>
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" maxlength="60" required placeholder="Nome e sobrenome">
+      </div>
+      <div class="hp" aria-hidden="true">
+        <label for="site">Não preencha</label>
+        <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
+      </div>
+      <div>
+        <span class="label" id="fotos-label">Suas fotos</span>
+        <input type="file" id="files" accept="image/*" multiple aria-labelledby="fotos-label">
+        <label class="pick" for="files">Toque para escolher as fotos</label>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <div>
+        <button class="btn" id="send" type="submit">Enviar memórias</button>
+        <div class="bar" id="bar" hidden><i id="fill"></i></div>
+        <p id="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </section>
+
+  <section id="ok" hidden>
+    <p class="eyebrow">Nossa Safra 2026</p>
+    <h1>Memórias <b>recebidas.</b></h1>
+    <p class="lead">Obrigado por fazer parte do que cultivamos juntos.</p>
+    <button class="btn" id="more" type="button">Enviar mais fotos</button>
+  </section>
+</main>
+
+<script>
+// Cole aqui a URL do App Script publicado (termina em /exec).
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbxSqxJpoPE3PP8vNMkgPvM70IzL8HYxtR5uCMPeVXiqyRzchzJ_v2bcKHaeJHZFfrPJww/exec";
+
+const MAX_FILES = 30, MAX_SIDE = 2400, MAX_BYTES = 25 * 1024 * 1024;
+const $ = id => document.getElementById(id);
+let items = [];   // {id, file, url, sent}
+let nextId = 1;
+
+function say(t){ $("status").textContent = t; }
+
+function render(){
+  const box = $("thumbs");
+  box.textContent = "";
+  items.forEach(it => {
+    const d = document.createElement("div");
+    d.className = "thumb" + (it.sent ? " done" : "");
+    const im = document.createElement("img");
+    im.src = it.url; im.alt = "";
+    d.appendChild(im);
+    if(!it.sent){
+      const b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("aria-label", "Remover foto");
+      const x = document.createElement("span");
+      x.textContent = "×";
+      b.appendChild(x);
+      b.onclick = () => { URL.revokeObjectURL(it.url); items = items.filter(o => o !== it); render(); };
+      d.appendChild(b);
+    }
+    box.appendChild(d);
+  });
+}
+
+$("files").addEventListener("change", e => {
+  let cut = false;
+  for(const f of e.target.files){
+    if(items.length >= MAX_FILES){ cut = true; break; }
+    items.push({id: nextId++, file: f, url: URL.createObjectURL(f), sent: false});
+  }
+  e.target.value = "";
+  render();
+  say(cut ? "Limite de " + MAX_FILES + " fotos por envio." : "");
+});
+
+function loadImage(file){
+  return new Promise((ok, no) => {
+    const im = new Image();
+    const u = URL.createObjectURL(file);
+    im.onload = () => { URL.revokeObjectURL(u); ok(im); };
+    im.onerror = () => { URL.revokeObjectURL(u); no(new Error("decode")); };
+    im.src = u;
+  });
+}
+
+// Reduz para até 2400 px. Formato que o navegador não abre (ex.: HEIC) vai como veio.
+async function prepare(file){
+  try{
+    const im = await loadImage(file);
+    const k = Math.min(1, MAX_SIDE / Math.max(im.naturalWidth, im.naturalHeight));
+    const c = document.createElement("canvas");
+    c.width = Math.round(im.naturalWidth * k);
+    c.height = Math.round(im.naturalHeight * k);
+    c.getContext("2d").drawImage(im, 0, 0, c.width, c.height);
+    const blob = await new Promise(r => c.toBlob(r, "image/jpeg", 0.88));
+    if(blob) return {blob, type: "image/jpeg", name: file.name.replace(/\.[^.]+$/, "") + ".jpg"};
+  }catch(_){}
+  return {blob: file, type: file.type || "image/heic", name: file.name};
+}
+
+function toBase64(blob){
+  return new Promise((ok, no) => {
+    const r = new FileReader();
+    r.onload = () => ok(String(r.result).split(",")[1]);
+    r.onerror = no;
+    r.readAsDataURL(blob);
+  });
+}
+
+async function post(data){
+  // text/plain evita o preflight de CORS que o Apps Script não responde.
+  for(let tent = 0; tent < 2; tent++){
+    try{
+      const res = await fetch(ENDPOINT, {method: "POST", headers: {"Content-Type": "text/plain;charset=utf-8"}, body: JSON.stringify(data)});
+      const j = await res.json();
+      if(j.ok) return true;
+      if(j.error) console.warn(j.error);
+    }catch(e){ console.warn(e); }
+  }
+  return false;
+}
+
+$("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const nome = $("nome").value.trim();
+  const pend = items.filter(i => !i.sent);
+  if(!nome){ say("Escreva seu nome para enviar."); $("nome").focus(); return; }
+  if(!pend.length){ say("Escolha pelo menos uma foto."); return; }
+  if(ENDPOINT.indexOf("/exec") < 0){ say("O envio ainda não foi ativado."); return; }
+
+  const site = $("site").value;
+  const total = pend.length;
+  let feitos = 0, falhas = 0;
+  $("send").disabled = true;
+  $("bar").hidden = false;
+  const passo = () => { $("fill").style.width = Math.round(100 * feitos / total) + "%"; };
+  passo();
+
+  let n = 0;
+  for(const it of pend){
+    n++;
+    say("Enviando foto " + n + " de " + pend.length + "...");
+    let ok = false;
+    try{
+      const p = await prepare(it.file);
+      if(p.blob.size <= MAX_BYTES){
+        ok = await post({tipo: "foto", nome, site, arquivo: p.name, mime: p.type, dados: await toBase64(p.blob)});
+      }
+    }catch(err){ console.warn(err); }
+    if(ok){ it.sent = true; render(); } else { falhas++; }
+    feitos++; passo();
+  }
+
+  $("send").disabled = false;
+  $("bar").hidden = true;
+  if(falhas){
+    say("Não foi possível enviar " + falhas + (falhas > 1 ? " itens" : " item") + ". Toque em Enviar memórias para tentar de novo.");
+    return;
+  }
+  items.forEach(i => URL.revokeObjectURL(i.url));
+  items = [];
+  render();
+  say("");
+  $("start").hidden = true;
+  $("ok").hidden = false;
+  window.scrollTo(0, 0);
+});
+
+$("more").addEventListener("click", () => {
+  $("ok").hidden = true;
+  $("start").hidden = false;
+});
+</script>
+</body>
+</html>
